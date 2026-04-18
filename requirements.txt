@@ -1,0 +1,8 @@
+python-telegram-bot[job-queue]==21.*
+supabase
+openai
+fpdf
+runwayml
+replicate
+requests
+python-dotenv
